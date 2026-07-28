@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "gridLayout": {
+      "enum": [
+        "3x2",
+        "4x2",
+        "5x2",
+        "4x3"
+      ],
+      "type": "string"
+    },
+    "outputCount": {
+      "maximum": 4,
+      "minimum": 1,
+      "type": "integer"
+    },
+    "panelAspectRatio": {
+      "const": "16:9",
+      "type": "string"
+    },
+    "panelCount": {
+      "enum": [
+        6,
+        8,
+        10,
+        12
+      ],
+      "type": "integer"
+    },
+    "renderMode": {
+      "const": "panel_grid",
+      "type": "string"
+    }
+  },
+  "required": [
+    "gridLayout",
+    "outputCount",
+    "panelAspectRatio",
+    "panelCount",
+    "renderMode"
+  ],
+  "type": "object"
+}

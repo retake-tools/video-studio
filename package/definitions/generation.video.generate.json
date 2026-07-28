@@ -1,0 +1,74 @@
+{
+  "capabilityId": "generation.video.generate",
+  "category": "video_generation",
+  "definitionHash": "sha256:retake-generation-video-generate-approved-package-v1",
+  "displayName": {
+    "default": "Generate video from approved package",
+    "locales": {
+      "zh-CN": "从已批准生成包生成视频"
+    }
+  },
+  "inputSlots": [
+    {
+      "artifactTypes": [
+        "video_generation_package"
+      ],
+      "bindingKinds": [
+        "artifact_revision"
+      ],
+      "cardinality": "one",
+      "dataTypes": [
+        "document"
+      ],
+      "required": true,
+      "semanticRole": "approved_generation_package",
+      "slotId": "generation_package"
+    },
+    {
+      "artifactTypes": [
+        "character_reference",
+        "scene_reference",
+        "prop_reference",
+        "storyboard_reference",
+        "reference"
+      ],
+      "bindingKinds": [
+        "asset",
+        "artifact_revision"
+      ],
+      "cardinality": "many",
+      "dataTypes": [
+        "image",
+        "video",
+        "audio"
+      ],
+      "required": false,
+      "semanticRole": "generation_reference",
+      "slotId": "references"
+    }
+  ],
+  "outputSlots": [
+    {
+      "artifactType": "video_clip",
+      "cardinality": "many",
+      "dataType": "video",
+      "projectionBlockTypes": [
+        "video"
+      ],
+      "schemaRef": "retake.video-set/v1",
+      "semanticRole": "generated_video",
+      "slotId": "videos"
+    }
+  ],
+  "parametersSchemaRef": "definitions/generation.video.generate.parameters.json",
+  "runtimeRequirements": [
+    "video_generation",
+    "durable_asset_output",
+    "explicit_external_action_authorization"
+  ],
+  "schemaVersion": 2,
+  "supportedAdapterClasses": [
+    "video.generate"
+  ],
+  "version": "0.1.0"
+}

@@ -1,0 +1,138 @@
+{
+  "capabilityId": "generation.video_package.prepare",
+  "category": "media_generation",
+  "definitionHash": "sha256:retake-generation-video-package-prepare-manifest-v2",
+  "displayName": {
+    "default": "Prepare video generation package",
+    "locales": {
+      "zh-CN": "准备视频生成包"
+    }
+  },
+  "inputSlots": [
+    {
+      "artifactTypes": [
+        "storyboard_plan"
+      ],
+      "bindingKinds": [
+        "block",
+        "asset",
+        "artifact_revision"
+      ],
+      "cardinality": "one",
+      "dataTypes": [
+        "document"
+      ],
+      "required": true,
+      "semanticRole": "storyboard_plan",
+      "slotId": "storyboard_plan"
+    },
+    {
+      "artifactTypes": [
+        "storyboard_sheet"
+      ],
+      "bindingKinds": [
+        "artifact_revision"
+      ],
+      "cardinality": "one",
+      "dataTypes": [
+        "image"
+      ],
+      "required": true,
+      "semanticRole": "approved_storyboard_sheet",
+      "slotId": "storyboard_sheet"
+    },
+    {
+      "artifactTypes": [],
+      "bindingKinds": [
+        "inline"
+      ],
+      "cardinality": "one",
+      "dataTypes": [
+        "text"
+      ],
+      "required": true,
+      "schemaRef": "retake.storyboard-unit-id/v1",
+      "semanticRole": "storyboard_unit_id",
+      "slotId": "unit_id"
+    },
+    {
+      "artifactTypes": [
+        "character_reference",
+        "scene_reference",
+        "prop_reference",
+        "storyboard_reference",
+        "reference"
+      ],
+      "bindingKinds": [
+        "block",
+        "asset",
+        "artifact_revision"
+      ],
+      "cardinality": "many",
+      "dataTypes": [
+        "image",
+        "video",
+        "audio"
+      ],
+      "required": false,
+      "semanticRole": "generation_reference",
+      "slotId": "references"
+    },
+    {
+      "artifactTypes": [],
+      "bindingKinds": [
+        "inline"
+      ],
+      "cardinality": "one",
+      "dataTypes": [
+        "structured_data"
+      ],
+      "required": true,
+      "schemaRef": "retake.generation-reference-manifest/v1",
+      "semanticRole": "generation_reference_manifest",
+      "slotId": "reference_manifest"
+    },
+    {
+      "artifactTypes": [],
+      "bindingKinds": [
+        "inline",
+        "block",
+        "asset",
+        "artifact_revision"
+      ],
+      "cardinality": "optional",
+      "dataTypes": [
+        "text",
+        "document"
+      ],
+      "required": false,
+      "semanticRole": "instruction",
+      "slotId": "instruction"
+    }
+  ],
+  "outputSlots": [
+    {
+      "artifactType": "video_generation_package",
+      "cardinality": "one",
+      "dataType": "document",
+      "projectionBlockTypes": [
+        "document"
+      ],
+      "schemaRef": "retake.video-generation-package-markdown/v1",
+      "semanticRole": "video_generation_package",
+      "slotId": "generation_package"
+    }
+  ],
+  "parametersSchemaRef": "definitions/generation.video_package.prepare.parameters.json",
+  "runtimeRequirements": [
+    "multimodal_text_generation",
+    "approved_storyboard_sheet_revision",
+    "typed_reference_manifest",
+    "durable_asset_output"
+  ],
+  "schemaVersion": 2,
+  "supportedAdapterClasses": [
+    "agent_runtime.text"
+  ],
+  "version": "0.2.0"
+}

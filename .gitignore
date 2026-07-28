@@ -1,0 +1,5 @@
+node_modules/
+package/node_modules/
+dist/
+*.retakepkg
+.DS_Store

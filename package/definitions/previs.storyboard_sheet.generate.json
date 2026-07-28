@@ -1,0 +1,91 @@
+{
+  "capabilityId": "previs.storyboard_sheet.generate",
+  "category": "previsualization",
+  "definitionHash": "sha256:retake-previs-storyboard-sheet-generate-v1",
+  "displayName": {
+    "default": "Generate storyboard sheet",
+    "locales": {
+      "zh-CN": "生成故事板宫格图"
+    }
+  },
+  "inputSlots": [
+    {
+      "artifactTypes": [
+        "storyboard_plan"
+      ],
+      "bindingKinds": [
+        "block",
+        "asset",
+        "artifact_revision"
+      ],
+      "cardinality": "one",
+      "dataTypes": [
+        "document"
+      ],
+      "required": true,
+      "semanticRole": "storyboard_plan",
+      "slotId": "storyboard_plan"
+    },
+    {
+      "artifactTypes": [],
+      "bindingKinds": [
+        "inline",
+        "block"
+      ],
+      "cardinality": "one",
+      "dataTypes": [
+        "text"
+      ],
+      "required": true,
+      "schemaRef": "retake.storyboard-unit-id/v1",
+      "semanticRole": "storyboard_unit_id",
+      "slotId": "unit_id"
+    },
+    {
+      "artifactTypes": [
+        "character_reference",
+        "scene_reference",
+        "prop_reference",
+        "storyboard_reference",
+        "reference"
+      ],
+      "bindingKinds": [
+        "block",
+        "asset",
+        "artifact_revision"
+      ],
+      "cardinality": "many",
+      "dataTypes": [
+        "image"
+      ],
+      "required": false,
+      "semanticRole": "reference",
+      "slotId": "references"
+    }
+  ],
+  "outputSlots": [
+    {
+      "artifactType": "storyboard_sheet",
+      "cardinality": "many",
+      "dataType": "image",
+      "projectionBlockTypes": [
+        "image"
+      ],
+      "schemaRef": "retake.storyboard-sheet-image/v1",
+      "semanticRole": "storyboard_sheet",
+      "slotId": "storyboard_sheet"
+    }
+  ],
+  "parametersSchemaRef": "definitions/previs.storyboard_sheet.generate.parameters.json",
+  "runtimeRequirements": [
+    "image_generation",
+    "multi_candidate_output",
+    "durable_asset_output"
+  ],
+  "schemaVersion": 2,
+  "supportedAdapterClasses": [
+    "image.generate",
+    "agent_runtime.media"
+  ],
+  "version": "0.1.0"
+}

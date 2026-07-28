@@ -1,0 +1,50 @@
+{
+  "contributions": [
+    {
+      "contributionId": "design.retake.video-studio.capability.generation-package",
+      "definitionHash": "sha256:retake-generation-video-package-prepare-manifest-v2",
+      "definitionPath": "definitions/generation.video_package.prepare.json",
+      "exportName": "generationPackageCapability",
+      "kind": "capability"
+    },
+    {
+      "contributionId": "design.retake.video-studio.capability.storyboard-sheet",
+      "definitionHash": "sha256:retake-previs-storyboard-sheet-generate-v1",
+      "definitionPath": "definitions/previs.storyboard_sheet.generate.json",
+      "exportName": "storyboardSheetCapability",
+      "kind": "capability"
+    },
+    {
+      "contributionId": "design.retake.video-studio.capability.video-generation",
+      "definitionHash": "sha256:retake-generation-video-generate-approved-package-v1",
+      "definitionPath": "definitions/generation.video.generate.json",
+      "exportName": "videoGenerationCapability",
+      "kind": "capability"
+    }
+  ],
+  "definitionHash": "sha256:video-studio-web-v1",
+  "description": {
+    "default": "Official story-to-video production capabilities for Retake.",
+    "locales": {
+      "zh-CN": "Retake 官方故事到视频生产能力。"
+    }
+  },
+  "name": {
+    "default": "Retake Video Studio",
+    "locales": {
+      "zh-CN": "Retake 视频工作室"
+    }
+  },
+  "permissions": [],
+  "pluginModuleId": "design.retake.video-studio.web",
+  "runtime": {
+    "entrypoint": "dist/index.js",
+    "hostApi": {
+      "maximumVersion": 2,
+      "minimumVersion": 2
+    },
+    "kind": "web_module"
+  },
+  "schemaVersion": 2,
+  "version": "0.1.0"
+}

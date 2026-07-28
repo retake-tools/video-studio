@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "aspectRatio": {
+      "enum": [
+        "9:16",
+        "16:9",
+        "1:1"
+      ],
+      "type": "string"
+    },
+    "durationSeconds": {
+      "maximum": 15,
+      "minimum": 4,
+      "type": "integer"
+    },
+    "maxPromptChars": {
+      "maximum": 4000,
+      "minimum": 500,
+      "type": "integer"
+    },
+    "packageMode": {
+      "const": "storyboard_authority_sequence",
+      "type": "string"
+    },
+    "promptLanguage": {
+      "enum": [
+        "zh",
+        "en"
+      ],
+      "type": "string"
+    }
+  },
+  "required": [
+    "aspectRatio",
+    "durationSeconds",
+    "maxPromptChars",
+    "packageMode",
+    "promptLanguage"
+  ],
+  "type": "object"
+}
