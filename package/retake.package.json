@@ -16,7 +16,7 @@
     ],
     "pluginModules": [
       {
-        "definitionHash": "sha256:video-studio-web-v1",
+        "definitionHash": "sha256:video-studio-web-activate-v2",
         "definitionPath": "retake.plugin.json",
         "pluginModuleId": "design.retake.video-studio.web",
         "resourcePaths": [
@@ -27,7 +27,7 @@
           "definitions/previs.storyboard_sheet.generate.json",
           "definitions/previs.storyboard_sheet.generate.parameters.json"
         ],
-        "version": "0.1.0"
+        "version": "0.1.1"
       }
     ],
     "skills": [
@@ -401,5 +401,5 @@
   "retakeHostCompatibility": ">=0.1.2 <0.2.0",
   "schemaVersion": 1,
   "signature": null,
-  "version": "0.1.0"
+  "version": "0.1.1"
 }
