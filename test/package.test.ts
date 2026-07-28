@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import test from 'node:test';
 import {
+  activate,
   generationPackageCapability,
   storyboardSheetCapability,
   videoGenerationCapability,
@@ -9,6 +10,7 @@ import {
 } from '../package/src/index.ts';
 
 test('single plugin exports the three production capabilities', () => {
+  assert.equal(typeof activate, 'function');
   assert.deepEqual(
     [
       generationPackageCapability,

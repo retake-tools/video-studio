@@ -1,6 +1,7 @@
 import {
   defineCapability,
   definePlugin,
+  type PluginActivationContext,
   type RetakeCapabilityContributionV2,
 } from '@retake/plugin-api';
 
@@ -211,12 +212,16 @@ export const videoStudioPlugin = definePlugin({
     storyboardSheetCapability,
     videoGenerationCapability,
   },
-  setup() {
-    return {
-      dispose() {},
-    };
-  },
+  setup: activate,
 });
+
+export function activate(_context: PluginActivationContext): {
+  dispose(): void;
+} {
+  return {
+    dispose() {},
+  };
+}
 
 function capability(
   definition: CapabilityDefinition,
