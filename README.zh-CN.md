@@ -25,3 +25,8 @@ npm test
 
 确定性 `.retakepkg` 由 Retake Package Toolchain 构建。发布 Registry release、tag 或提升到
 `main` 仍需要单独的发布确认。
+
+## 开源协议
+
+Retake Video Studio 使用 [Apache License 2.0](./LICENSE)，需要保留的署名信息见
+[NOTICE](./NOTICE)。

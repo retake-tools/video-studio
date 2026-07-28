@@ -31,3 +31,9 @@ npm test
 The controlled `.retakepkg` build is performed by the Retake Package
 toolchain. Publishing a Registry release, tag, or `main` promotion requires
 separate release approval.
+
+## License
+
+Retake Video Studio is available under the
+[Apache License 2.0](./LICENSE). Required attribution notices are provided in
+[NOTICE](./NOTICE).
