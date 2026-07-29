@@ -16,6 +16,24 @@ history, Package lifecycle, permissions, connections, Provider credentials,
 and human Gate decisions. Video Studio owns the story-to-video methods and
 their typed inputs, outputs, stages, locks, and review boundaries.
 
+## Install
+
+In Retake Whiteboard 0.1.3 or later, open **Settings → Plugin library**.
+To follow the latest stable release and receive update notifications, install:
+
+```text
+github:retake-tools/video-studio@main#subdirectory=package
+```
+
+For an immutable, reproducible install, use the current release tag:
+
+```text
+github:retake-tools/video-studio@v0.1.3#subdirectory=package
+```
+
+`main` is the moving stable update channel. The version tag remains fixed and
+does not move.
+
 ## Development
 
 Canonical development and CI use Node.js 24. Node.js 22 remains a compatibility

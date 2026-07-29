@@ -12,6 +12,23 @@ Retake Whiteboard 继续负责画布、Asset、Execution、History、Package 生
 Provider 凭据和人工 Gate；Video Studio 负责故事到视频方法及其 typed 输入、输出、Stage、lock 和
 评审边界。
 
+## 安装
+
+在 Retake Whiteboard 0.1.3 或更高版本中打开 **设置 → 插件库**。如需跟随最新稳定版并接收更新
+通知，输入：
+
+```text
+github:retake-tools/video-studio@main#subdirectory=package
+```
+
+如需不可变且可复现的安装，使用当前发布 tag：
+
+```text
+github:retake-tools/video-studio@v0.1.3#subdirectory=package
+```
+
+`main` 是持续移动的稳定更新通道；版本 tag 保持固定。
+
 ## 开发验证
 
 canonical 开发和 CI 使用 Node.js 24，Node.js 22 保持兼容门禁：
