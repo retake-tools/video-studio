@@ -6,6 +6,7 @@ const packageRoot = new URL('../package/', import.meta.url);
 const authoringPackage = await readJson('package.json', repositoryRoot);
 const rootPackage = await readJson('retake.package.json', packageRoot);
 const pluginModule = await readJson('retake.plugin.json', packageRoot);
+const readme = await readFile(new URL('README.md', repositoryRoot), 'utf8');
 
 assert.equal(authoringPackage.version, rootPackage.version);
 assert.equal(pluginModule.version, rootPackage.version);
@@ -14,6 +15,18 @@ assert.equal(rootPackage.build.entrypoint, 'src/index.ts');
 assert.equal(rootPackage.dependencies.length, 0);
 assert.equal(rootPackage.packageId, 'design.retake.video-studio');
 assert.equal(pluginModule.pluginModuleId, 'design.retake.video-studio.web');
+assert.ok(
+  readme.includes(
+    'github:retake-tools/video-studio@main#subdirectory=package',
+  ),
+  'README must document the stable Git update source.',
+);
+assert.ok(
+  readme.includes(
+    `github:retake-tools/video-studio@v${authoringPackage.version}#subdirectory=package`,
+  ),
+  'README must document the immutable version-tag source.',
+);
 
 for (const filePath of [
   '.github/workflows/ci.yml',

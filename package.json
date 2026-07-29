@@ -1,6 +1,6 @@
 {
   "name": "@retake-tools/video-studio-source",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "license": "Apache-2.0",
   "private": true,
   "description": "Source and validation workspace for the Retake Video Studio package.",

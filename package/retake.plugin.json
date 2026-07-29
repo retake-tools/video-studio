@@ -22,7 +22,7 @@
       "kind": "capability"
     }
   ],
-  "definitionHash": "sha256:video-studio-web-license-v3",
+  "definitionHash": "sha256:video-studio-web-license-v4",
   "description": {
     "default": "Official story-to-video production capabilities for Retake.",
     "locales": {
@@ -46,5 +46,5 @@
     "kind": "web_module"
   },
   "schemaVersion": 2,
-  "version": "0.1.2"
+  "version": "0.1.3"
 }
