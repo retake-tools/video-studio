@@ -16,7 +16,7 @@
     ],
     "pluginModules": [
       {
-        "definitionHash": "sha256:video-studio-web-v1",
+        "definitionHash": "sha256:video-studio-web-license-v3",
         "definitionPath": "retake.plugin.json",
         "pluginModuleId": "design.retake.video-studio.web",
         "resourcePaths": [
@@ -27,7 +27,7 @@
           "definitions/previs.storyboard_sheet.generate.json",
           "definitions/previs.storyboard_sheet.generate.parameters.json"
         ],
-        "version": "0.1.0"
+        "version": "0.1.2"
       }
     ],
     "skills": [
@@ -360,6 +360,7 @@
   ],
   "files": [
     "LICENSE",
+    "NOTICE",
     "README.md",
     "agents/agent-story-production-director/retake.agent.json",
     "definitions/generation.video.generate.json",
@@ -380,16 +381,16 @@
     "skills/video-generation-from-approved-package/retake.skill.json",
     "skills/video-generation-package-from-approved-storyboard/retake.skill.json",
     "src/index.ts",
-    "vendor/npm/retake-plugin-api-0.1.0.tgz",
-    "vendor/npm/retake-tools-package-contracts-0.1.0.tgz",
-    "vendor/npm/retake-tools-plugin-runtime-0.1.0.tgz",
+    "vendor/npm/retake-plugin-api-0.1.2.tgz",
+    "vendor/npm/retake-tools-package-contracts-0.1.2.tgz",
+    "vendor/npm/retake-tools-plugin-runtime-0.1.2.tgz",
     "workflows/workflow-approved-generation-package-to-video/retake.workflow.json",
     "workflows/workflow-story-to-storyboard/retake.workflow.json",
     "workflows/workflow-storyboard-unit-to-generation-package/retake.workflow.json",
     "workflows/workflow-storyboard-unit-to-sheet/retake.workflow.json"
   ],
   "integrity": "sha256:auto",
-  "license": "MIT",
+  "license": "Apache-2.0",
   "name": "Retake Video Studio",
   "optionalDependencies": [],
   "packageId": "design.retake.video-studio",
@@ -401,5 +402,5 @@
   "retakeHostCompatibility": ">=0.1.2 <0.2.0",
   "schemaVersion": 1,
   "signature": null,
-  "version": "0.1.0"
+  "version": "0.1.2"
 }

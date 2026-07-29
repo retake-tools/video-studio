@@ -1,7 +1,7 @@
 # Retake Video Studio Package
 
 This directory is the portable source for
-`design.retake.video-studio@0.1.0`.
+`design.retake.video-studio@0.1.2`.
 
 The single Retake Package contains:
 

@@ -6,7 +6,9 @@ const manifest = await readJson('retake.package.json');
 const plugin = await readJson('retake.plugin.json');
 
 assert.equal(manifest.packageId, 'design.retake.video-studio');
-assert.equal(manifest.version, '0.1.0');
+assert.equal(manifest.version, '0.1.2');
+assert.equal(manifest.license, 'Apache-2.0');
+assert.equal(manifest.files.includes('NOTICE'), true);
 assert.deepEqual(manifest.dependencies, []);
 assert.equal(manifest.components.pluginModules.length, 1);
 assert.equal(manifest.components.skills.length, 8);
